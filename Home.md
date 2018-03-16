@@ -43,6 +43,13 @@ Example:
 `medium.channel.client.bitrate.kbps=150`
 
 
+<br><br>
+**Keepalive NVR and Cloud Connection**
+##### Versions N/A [Source Link](https://community.ubnt.com/t5/UniFi-Video-Beta/List-of-all-system-properties-options-to-add/m-p/2278866/highlight/true#M18395)
+`cloud.wsclient.ping.interval.ms=5000`<br>
+`cloud.wsclient.ping.missed.limit=5`
+
+
 
 
 
