@@ -14,7 +14,7 @@ Example:
 
 **Increase Timeout for Export Size**
 ##### Versions 3.5+
-[Link to Discussion](https://community.ubnt.com/t5/UniFi-Video-Beta/List-of-all-system-properties-options-to-add/m-p/2274807/highlight/true#M18385)
+[Link](https://community.ubnt.com/t5/UniFi-Video-Beta/List-of-all-system-properties-options-to-add/m-p/2274807/highlight/true#M18385)
 
 `export.tempdir=/path/to/location`
 
