@@ -36,6 +36,12 @@ Example:
 `av.tempdir=R:\\ufvtempdirectory`<br>
 `app.av.cache.space.check=true`
 
+<br><br>
+**Change Minimum Adaptive Bitrate**
+##### Versions 3.9.4+ [Source Link](https://community.ubnt.com/t5/UniFi-Video-Beta/List-of-all-system-properties-options-to-add/m-p/2274748/highlight/true#M18384)
+`medium.channel.motion.bitrate.kbps=750`<br>
+`medium.channel.client.bitrate.kbps=150`
+
 
 
 
