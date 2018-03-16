@@ -20,20 +20,20 @@ Example:
 <br><br>
 **Change Session Timeout**
 ##### Versions N/A [Source Link](https://community.ubnt.com/t5/UniFi-Video-Beta/List-of-all-system-properties-options-to-add/m-p/2274814/highlight/true#M18386)
-`debug=true`
+`debug=true`<br>
 `app.session.timeout=some value in seconds`
 
 
 <br><br>
 **Change Video Chunk Size**
 ##### Versions 3.9.4+ [Source Link](https://community.ubnt.com/t5/UniFi-Video-Beta/List-of-all-system-properties-options-to-add/m-p/2274748/highlight/true#M18384)
-`ufv.cam.gop-length.seconds=2`
+`ufv.cam.gop-length.seconds=2`<br>
 `recording.chunk.length.seconds=2`
 
 <br><br>
 **How to add RAM Disk**
 ##### Versions N/A Windows [Source Link](https://community.ubnt.com/t5/UniFi-Video-Beta/List-of-all-system-properties-options-to-add/m-p/2274748/highlight/true#M18384)  |  [Official UBNT Source](https://help.ubnt.com/hc/en-us/articles/115013057668-UniFi-Video-Using-a-RAMDisk-as-a-UniFi-Video-Temporary-Directory-in-Windows)
-`av.tempdir=R:\\ufvtempdirectory`
+`av.tempdir=R:\\ufvtempdirectory`<br>
 `app.av.cache.space.check=true`
 
 
