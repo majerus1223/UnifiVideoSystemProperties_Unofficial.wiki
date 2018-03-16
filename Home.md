@@ -32,7 +32,7 @@ Example:
 
 <br><br>
 **How to add RAM Disk**
-##### Versions N/A Windows[Source Link](https://community.ubnt.com/t5/UniFi-Video-Beta/List-of-all-system-properties-options-to-add/m-p/2274748/highlight/true#M18384)[Official UBNT Source](https://help.ubnt.com/hc/en-us/articles/115013057668-UniFi-Video-Using-a-RAMDisk-as-a-UniFi-Video-Temporary-Directory-in-Windows)
+##### Versions N/A Windows[Source Link](https://community.ubnt.com/t5/UniFi-Video-Beta/List-of-all-system-properties-options-to-add/m-p/2274748/highlight/true#M18384)  [Official UBNT Source](https://help.ubnt.com/hc/en-us/articles/115013057668-UniFi-Video-Using-a-RAMDisk-as-a-UniFi-Video-Temporary-Directory-in-Windows)
 `av.tempdir=R:\\ufvtempdirectory`
 `app.av.cache.space.check=true`
 
