@@ -9,8 +9,8 @@
 
 Example formatting below:
 
-Increase Timeout for Export Size
-Versions 3.5+ 
+**Increase Timeout for Export Size**
+_Versions 3.5+_ 
 
 `export.tempdir=/path/to/location`
 
