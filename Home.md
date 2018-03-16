@@ -18,5 +18,13 @@ Example:
 `export.tempdir=/path/to/location`
 
 
+**Change Session Timeout**
+##### Versions N/A [Source Link](https://community.ubnt.com/t5/UniFi-Video-Beta/List-of-all-system-properties-options-to-add/m-p/2274814/highlight/true#M18386)
+`debug=true`
+`app.session.timeout=some value in seconds`
+
+
+
+
 
 
