@@ -13,10 +13,10 @@ Example:
 <br><br>
 
 **Increase Timeout for Export Size**
-##### Versions 3.5+
+##### Versions 3.5+ [Link](https://community.ubnt.com/t5/UniFi-Video-Beta/List-of-all-system-properties-options-to-add/m-p/2274807/highlight/true#M18385)
 
 `export.tempdir=/path/to/location`
-[Link](https://community.ubnt.com/t5/UniFi-Video-Beta/List-of-all-system-properties-options-to-add/m-p/2274807/highlight/true#M18385)
+
 
 
 
